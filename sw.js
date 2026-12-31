@@ -1,10 +1,11 @@
-const CACHE_NAME = "wortschatz-shell-v13";
+const CACHE_NAME = "wortschatz-shell-v14";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./auth.js",
+  "./analytics.js",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
